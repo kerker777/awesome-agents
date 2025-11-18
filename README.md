@@ -1,148 +1,148 @@
 # 🤖 Awesome Agents
 
-Awesome Agents is a curated list of open-source tools and products to build AI agents.
+Awesome Agents 是一個精選的開源工具與產品列表，用於打造 AI 代理程式（AI Agents）。
 
-## Table of Contents
+## 目錄
 
 - [🤖 Awesome Agents](#-awesome-agents)
-  - [Table of Contents](#table-of-contents)
-  - [Frameworks](#frameworks)
-  - [Testing and Evaluation](#testing-and-evaluation)
-  - [Software Development](#software-development)
-  - [Research](#research)
-  - [Conversational / General Agents](#conversational--general-agents)
-  - [Game / Simulation](#game--simulation)
-  - [Knowledge Management](#knowledge-management)
-  - [Automation](#automation)
-    - [Browser](#browser)
-    - [Multimodal](#multimodal)
+  - [目錄](#目錄)
+  - [框架](#框架)
+  - [測試與評估](#測試與評估)
+  - [軟體開發](#軟體開發)
+  - [研究](#研究)
+  - [對話型／通用 Agents](#對話型通用-agents)
+  - [遊戲／模擬](#遊戲模擬)
+  - [知識管理](#知識管理)
+  - [自動化](#自動化)
+    - [瀏覽器](#瀏覽器)
+    - [多模態](#多模態)
 
-## Frameworks
+## 框架
 
-- [llama-agentic-system](https://github.com/meta-llama/llama-agentic-system): Agentic components of the Llama Stack APIs ![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/llama-agentic-system?style=social)
-- [Transformers Agents](https://huggingface.co/docs/transformers/transformers_agents): Provides a natural language API on top of transformers
-- [LlamaIndex](https://github.com/jerryjliu/llama_index): provides a central interface to connect your LLM's with external data. ![GitHub Repo stars](https://img.shields.io/github/stars/jerryjliu/llama_index?style=social)
-- [LangChain](https://github.com/hwchase17/langchain): the original 🐍 ![GitHub Repo stars](https://img.shields.io/github/stars/hwchase17/langchain?style=social)
-- [Botpress](https://github.com/botpress/botpress): The building blocks for building chatbots ![GitHub Repo stars](https://img.shields.io/github/stars/botpress/botpress?style=social)
-- [Haystack](https://github.com/deepset-ai/haystack): NLP framework to interact with your data using Transformer models and LLMs ![GitHub Repo stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=social)
-- [Semantic Kernel](https://github.com/microsoft/semantic-kernel): Microsoft C# SDK to integrate cutting-edge LLM technology quickly and easily into your apps ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/semantic-kernel?style=social)
-- [Agent-LLM](https://github.com/Josh-XT/Agent-LLM): An Artificial Intelligence Automation Platform. ![GitHub Repo stars](https://img.shields.io/github/stars/Josh-XT/Agent-LLM?style=social)
-- [LLM Agents](https://github.com/mpaepper/llm_agents): Build agents which are controlled by LLMs ![GitHub Repo stars](https://img.shields.io/github/stars/mpaepper/llm_agents?style=social)
-- [e2b](https://github.com/e2b-dev/e2b): Open-source platform for building & deploying virtual developers’ agents
-- [Dust](https://github.com/dust-tt/dust): Design and Deploy Large Language Model Apps ![GitHub Repo stars](https://img.shields.io/github/stars/dust-tt/dust?style=social)
-- [MetaGPT](https://github.com/geekan/MetaGPT): The Multi-Agent Meta Programming Framework: Given one line Requirement, return PRD, Design, Tasks, Repo and CI ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
-- [AgentFlow](https://github.com/simonmesmith/agentflow): About Complex LLM Workflows from Simple JSON. ![GitHub Repo stars](https://img.shields.io/github/stars/simonmesmith/agentflow?style=social)
-- [Lagent](https://github.com/InternLM/lagent): A lightweight framework for building LLM-based agents ![GitHub Repo stars](https://img.shields.io/github/stars/InternLM/lagent?style=social)
-- [Autogen](https://github.com/microsoft/autogen): Enable Next-Gen Large Language Model Applications. ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/autogen?style=social)
-- [AgentVerse](https://github.com/openbmb/agentverse) Provides a flexible framework that simplifies the process of building custom multi-agent environments for LLMs ![GitHub Repo stars](https://img.shields.io/github/stars/openbmb/agentverse?style=social)
-- [Maestro](https://github.com/Doriandarko/maestro): A framework for Claude Opus to intelligently orchestrate subagents. ![GitHub Repo stars](https://img.shields.io/github/stars/Doriandarko/maestro?style=social)
-- [AgentScope](https://github.com/modelscope/agentscope): Start building LLM-empowered multi-agent applications in an easier way. ![GitHub Repo stars](https://img.shields.io/github/stars/modelscope/agentscope?style=social)
-- [CrewAI](https://github.com/joaomdmoura/crewai): Cutting-edge framework for orchestrating role-playing, autonomous AI agents. ![GitHub Repo stars](https://img.shields.io/github/stars/joaomdmoura/crewai?style=social)
-- [Swarm](https://github.com/openai/swarm): Educational framework exploring ergonomic, lightweight multi-agent orchestration by OpenAI. ![GitHub Repo stars](https://img.shields.io/github/stars/openai/swarm?style=social)
-- [agency-swarm](https://github.com/VRSEN/agency-swarm): Reliable agent framework built on top of the latest OpenAI Assistants API. ![GitHub Repo stars](https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social)
-- [Upsonic](https://github.com/upsonic/upsonic): Reliable agent framework that supports MCP. ![GitHub Repo stars](https://img.shields.io/github/stars/upsonic/upsonic?style=social)
-- [Mastra](https://github.com/mastra-ai/mastra): Mastra is an opinionated TypeScript framework that helps you build AI applications and features quickly. ![GitHub Repo stars](https://img.shields.io/github/stars/mastra-ai/mastra?style=social)
-- [Vectara-agentic](https://github.com/vectara/py-vectara-agentic): Vectara-agentic is a framework for creating AI Assistants and agents using Vectara.
-- [Portia AI](https://github.com/portiaAI/portia-sdk-python/) Portia is a new open source agentic Python framework designed for creating reliable agents in production. ![GitHub Repo stars](https://img.shields.io/github/stars/portiaAI/portia-sdk-python?style=social)
-- [AgentDock](https://github.com/AgentDock/AgentDock): Stop wrestling with countless APIs and complex integrations. AgentDock provides the open-source foundation to build, manage, and deploy production-ready AI agents and workflows, frictionlessly. ![GitHub Repo stars](https://img.shields.io/github/stars/agentdock/agentdock?style=social)
-- [Modus](https://github.com/hypermodeinc/modus): An open source, serverless framework for building intelligent agents and APIs in Go or AssemblyScript (a TypeScript-like language).
-- [Swarms Framework](https://github.com/kyegomez/swarms) Bleeding-Edge Multi-Agent Orchestration Framework for Enterprise Applications ![GitHub Repo stars](https://img.shields.io/github/stars/kyegomez/swarms?style=social)
-- [Strands Agents SDK](https://github.com/strands-agents/sdk-python): A model-driven approach to building AI agents in just a few lines of code. ![GitHub Repo stars](https://img.shields.io/github/stars/strands-agents/sdk-python?style=social)
-- [AgentUp](https://github.com/RedDotRocket/AgentUp): Designed with security, scalability, and extensibility at its foundation, AgentUp streamlines development through a configuration-driven architecture and rich plugin ecosystem ![GitHub Repo stars](https://img.shields.io/github/stars/RedDotRocket/AgentUp?style=social)
-- [VoltAgent](https://github.com/VoltAgent/voltagent) - An open source TypeScript Framework for building AI agents with built-in LLM observability. ![GitHub Repo stars](https://img.shields.io/github/stars/voltagent/voltagent?style=social)
-- [Agentic Context Engine](https://github.com/kayba-ai/agentic-context-engine): Self-improving agents that learn from execution feedback. LangChain integration for agents that curate their own context. ![GitHub Repo stars](https://img.shields.io/github/stars/kayba-ai/agentic-context-engine?style=social)
-- [Astron](https://github.com/iflytek/astron-agent): Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.
+- [llama-agentic-system](https://github.com/meta-llama/llama-agentic-system): Llama Stack APIs 的代理式元件 ![GitHub Repo stars](https://img.shields.io/github/stars/meta-llama/llama-agentic-system?style=social)
+- [Transformers Agents](https://huggingface.co/docs/transformers/transformers_agents): 在 transformers 之上提供自然語言 API
+- [LlamaIndex](https://github.com/jerryjliu/llama_index): 提供一個中央介面，用於連接您的 LLM 與外部資料 ![GitHub Repo stars](https://img.shields.io/github/stars/jerryjliu/llama_index?style=social)
+- [LangChain](https://github.com/hwchase17/langchain): 最初的 🐍 ![GitHub Repo stars](https://img.shields.io/github/stars/hwchase17/langchain?style=social)
+- [Botpress](https://github.com/botpress/botpress): 打造聊天機器人的基礎模組 ![GitHub Repo stars](https://img.shields.io/github/stars/botpress/botpress?style=social)
+- [Haystack](https://github.com/deepset-ai/haystack): 使用 Transformer 模型與 LLM 與您的資料互動的 NLP 框架 ![GitHub Repo stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=social)
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel): Microsoft C# SDK，快速且輕鬆地將尖端 LLM 技術整合到您的應用程式中 ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/semantic-kernel?style=social)
+- [Agent-LLM](https://github.com/Josh-XT/Agent-LLM): 一個人工智慧自動化平台 ![GitHub Repo stars](https://img.shields.io/github/stars/Josh-XT/Agent-LLM?style=social)
+- [LLM Agents](https://github.com/mpaepper/llm_agents): 打造由 LLM 控制的 agents ![GitHub Repo stars](https://img.shields.io/github/stars/mpaepper/llm_agents?style=social)
+- [e2b](https://github.com/e2b-dev/e2b): 用於建構與部署虛擬開發者 agents 的開源平台
+- [Dust](https://github.com/dust-tt/dust): 設計並部署大型語言模型應用程式 ![GitHub Repo stars](https://img.shields.io/github/stars/dust-tt/dust?style=social)
+- [MetaGPT](https://github.com/geekan/MetaGPT): 多代理元編程框架：給定一行需求，返回 PRD、設計、任務、程式庫與 CI ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
+- [AgentFlow](https://github.com/simonmesmith/agentflow): 透過簡單的 JSON 建立複雜的 LLM 工作流程 ![GitHub Repo stars](https://img.shields.io/github/stars/simonmesmith/agentflow?style=social)
+- [Lagent](https://github.com/InternLM/lagent): 用於建構基於 LLM 的 agents 的輕量級框架 ![GitHub Repo stars](https://img.shields.io/github/stars/InternLM/lagent?style=social)
+- [Autogen](https://github.com/microsoft/autogen): 啟用新世代大型語言模型應用程式 ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/autogen?style=social)
+- [AgentVerse](https://github.com/openbmb/agentverse) 提供一個靈活的框架，簡化為 LLM 建構自訂多代理環境的過程 ![GitHub Repo stars](https://img.shields.io/github/stars/openbmb/agentverse?style=social)
+- [Maestro](https://github.com/Doriandarko/maestro): 一個讓 Claude Opus 智慧地編排子代理的框架 ![GitHub Repo stars](https://img.shields.io/github/stars/Doriandarko/maestro?style=social)
+- [AgentScope](https://github.com/modelscope/agentscope): 以更簡單的方式開始建構 LLM 賦能的多代理應用程式 ![GitHub Repo stars](https://img.shields.io/github/stars/modelscope/agentscope?style=social)
+- [CrewAI](https://github.com/joaomdmoura/crewai): 用於編排角色扮演、自主 AI agents 的尖端框架 ![GitHub Repo stars](https://img.shields.io/github/stars/joaomdmoura/crewai?style=social)
+- [Swarm](https://github.com/openai/swarm): OpenAI 推出的教育性框架，探索符合人體工學、輕量級的多代理編排 ![GitHub Repo stars](https://img.shields.io/github/stars/openai/swarm?style=social)
+- [agency-swarm](https://github.com/VRSEN/agency-swarm): 建立在最新 OpenAI Assistants API 之上的可靠 agent 框架 ![GitHub Repo stars](https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social)
+- [Upsonic](https://github.com/upsonic/upsonic): 支援 MCP 的可靠 agent 框架 ![GitHub Repo stars](https://img.shields.io/github/stars/upsonic/upsonic?style=social)
+- [Mastra](https://github.com/mastra-ai/mastra): Mastra 是一個有主見的 TypeScript 框架，協助您快速建構 AI 應用程式與功能 ![GitHub Repo stars](https://img.shields.io/github/stars/mastra-ai/mastra?style=social)
+- [Vectara-agentic](https://github.com/vectara/py-vectara-agentic): Vectara-agentic 是使用 Vectara 建立 AI 助理與 agents 的框架
+- [Portia AI](https://github.com/portiaAI/portia-sdk-python/) Portia 是一個新的開源代理式 Python 框架，專為在生產環境中建立可靠的 agents 而設計 ![GitHub Repo stars](https://img.shields.io/github/stars/portiaAI/portia-sdk-python?style=social)
+- [AgentDock](https://github.com/AgentDock/AgentDock): 不再與無數 API 和複雜整合搏鬥。AgentDock 提供開源基礎，讓您輕鬆建構、管理與部署可用於生產環境的 AI agents 與工作流程 ![GitHub Repo stars](https://img.shields.io/github/stars/agentdock/agentdock?style=social)
+- [Modus](https://github.com/hypermodeinc/modus): 一個開源、無伺服器框架，用於使用 Go 或 AssemblyScript（類似 TypeScript 的語言）建構智慧 agents 與 API
+- [Swarms Framework](https://github.com/kyegomez/swarms) 用於企業應用的前沿多代理編排框架 ![GitHub Repo stars](https://img.shields.io/github/stars/kyegomez/swarms?style=social)
+- [Strands Agents SDK](https://github.com/strands-agents/sdk-python): 只需幾行程式碼，以模型驅動的方式建構 AI agents ![GitHub Repo stars](https://img.shields.io/github/stars/strands-agents/sdk-python?style=social)
+- [AgentUp](https://github.com/RedDotRocket/AgentUp): 以安全性、可擴展性與可延展性為基礎設計，AgentUp 透過配置驅動架構與豐富的外掛生態系統簡化開發 ![GitHub Repo stars](https://img.shields.io/github/stars/RedDotRocket/AgentUp?style=social)
+- [VoltAgent](https://github.com/VoltAgent/voltagent) - 一個開源 TypeScript 框架，用於建構具備內建 LLM 可觀測性的 AI agents ![GitHub Repo stars](https://img.shields.io/github/stars/voltagent/voltagent?style=social)
+- [Agentic Context Engine](https://github.com/kayba-ai/agentic-context-engine): 從執行反饋中學習的自我改進 agents。與 LangChain 整合，讓 agents 能夠策劃自己的上下文 ![GitHub Repo stars](https://img.shields.io/github/stars/kayba-ai/agentic-context-engine?style=social)
+- [Astron](https://github.com/iflytek/astron-agent): 企業級、商業友善的代理式工作流程平台，用於建構新世代 SuperAgents
 
-## Testing and Evaluation
-- [Voice Lab](https://github.com/saharmor/voice-lab): A comprehensive testing and evaluation framework for voice agents across language models, prompts, and agent personas. ![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/voice-lab?style=social)
-- [Open-RAG-Eval](https://github.com/vectara/open-rag-eval): an open source RAG evaluation framework that does not require golden answers, and can be used to evaluate performance of RAG tools connected to an AI Agent (Agentic RAG)
-- [EvoAgentX](https://github.com/EvoAgentX/EvoAgentX) - EvoAgentX is building a Self-Evolving Ecosystem of AI Agents, it will give you automated framework for evaluating and evolving agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/EvoAgentX/EvoAgentX?style=social)
+## 測試與評估
+- [Voice Lab](https://github.com/saharmor/voice-lab): 一個全面的測試與評估框架，用於跨語言模型、提示詞與 agent 角色的語音 agents ![GitHub Repo stars](https://img.shields.io/github/stars/saharmor/voice-lab?style=social)
+- [Open-RAG-Eval](https://github.com/vectara/open-rag-eval): 一個開源 RAG 評估框架，不需要黃金答案，可用於評估連接到 AI Agent 的 RAG 工具效能（Agentic RAG）
+- [EvoAgentX](https://github.com/EvoAgentX/EvoAgentX) - EvoAgentX 正在建構一個自我進化的 AI Agents 生態系統，它將為您提供自動化框架，用於評估與進化代理式工作流程 ![GitHub Repo stars](https://img.shields.io/github/stars/EvoAgentX/EvoAgentX?style=social)
 
-## Software Development
+## 軟體開發
 
-- [MetaGPT](https://github.com/geekan/MetaGPT): The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
-- [OpenHands](https://github.com/All-Hands-AI/OpenHands): 🙌 OpenHands: Code Less, Make More. (formerly OpenDevin), a platform for software development agents powered by AI ![GitHub Repo stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social)
-- [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot): GPT Pilot is the core technology for the Pythagora VS Code extension that aims to provide the first real AI developer companion. ![GitHub Repo stars](https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social)
-- [Aider](https://github.com/Aider-AI/aider): aider is AI pair programming in your terminal ![GitHub Repo stars](https://img.shields.io/github/stars/Aider-AI/aider?style=social)
-- [Devika](https://github.com/stitionai/devika): Devika is an Agentic AI Software Engineer that can understand high-level human instructions, break them down into steps, research relevant information, and write code to achieve the given objective ![GitHub Repo stars](https://img.shields.io/github/stars/stitionai/devika?style=social)
-- [RepoAgent](https://github.com/OpenBMB/RepoAgent): An LLM-powered repository agent designed to assist developers and teams in generating documentation and understanding repositories quickly ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/RepoAgent?style=social)
-- [DSPy](https://github.com/stanfordnlp/dspy): The framework for programming—not prompting—foundation models ![GitHub Repo stars](https://img.shields.io/github/stars/stanfordnlp/dspy?style=social)
-- [ThinkGPT](https://github.com/alaeddine-13/thinkgpt): Agent techniques to augment your LLM and push it beyond its limits ![GitHub Repo stars](https://img.shields.io/github/stars/alaeddine-13/thinkgpt?style=social)
-- [PyCodeAGI](https://github.com/chakkaradeep/pyCodeAGI): A small AGI experiment to generate a Python app given what app the user wants to build ![GitHub Repo stars](https://img.shields.io/github/stars/chakkaradeep/pyCodeAGI?style=social)
-- [SuperAGI](https://github.com/TransformerOptimus/SuperAGI): SuperAGI - A dev-first open source autonomous AI agent framework ![GitHub Repo stars](https://img.shields.io/github/stars/TransformerOptimus/SuperAGI?style=social)
-- [Plandex](https://github.com/plandex-ai/plandex): An AI coding engine for complex tasks ![GitHub Repo stars](https://img.shields.io/github/stars/plandex-ai/plandex?style=social)
-- [Codel](https://github.com/semanser/codel): ✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, browser, and editor. ![GitHub Repo stars](https://img.shields.io/github/stars/semanser/codel?style=social)
-- [DB GPT](https://github.com/csunny/DB-GPT): Interact your data and environment using the local GPT, no data leaks, 100% privately, 100% security ![GitHub Repo stars](https://img.shields.io/github/stars/csunny/DB-GPT?style=social)
-- [Agency](https://github.com/neurocult/agency): 🕵️‍♂️ Library designed for developers eager to explore the potential of Large Language Models (LLMs) and other generative AI through a clean, effective, and Go-idiomatic approach ![GitHub Repo stars](https://img.shields.io/github/stars/neurocult/agency?style=social)
-- [TaskWeaver](https://github.com/microsoft/TaskWeaver): A code-first agent framework for seamlessly planning and executing data analytics tasks. ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/TaskWeaver?style=social)
-- [MicroAgent](https://github.com/aymenfurter/microagents): Agents Capable of Self-Editing Their Prompts / Python Code ![GitHub Repo stars](https://img.shields.io/github/stars/aymenfurter/microagents?style=social)
-- [SWE Agent](https://github.com/princeton-nlp/swe-agent): SWE-agent takes a GitHub issue and tries to automatically fix it, using GPT-4, or your LM of choice. ![GitHub Repo stars](https://img.shields.io/github/stars/princeton-nlp/swe-agent?style=social)
-- [AgentRun](https://github.com/Jonathan-Adly/AgentRun): The easiest, and fastest way to run AI-generated Python code safely ![GitHub Repo stars](https://img.shields.io/github/stars/Jonathan-Adly/AgentRun?style=social)
-- [Claude Engineer](https://github.com/Doriandarko/claude-engineer): Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.
-- [Vision agent](https://github.com/landing-ai/vision-agent): Vision Agent is a library that helps you utilize agent frameworks to generate code to solve your vision task. ![GitHub Repo stars](https://img.shields.io/github/stars/landing-ai/vision-agent?style=social)
-- [Nous](https://github.com/TrafficGuard/nous): TypeScript AI agent platform with Autonomous agents, Software developer agents, AI code review agents and more. ![GitHub Repo stars](https://img.shields.io/github/stars/TrafficGuard/nous?style=social)
-- [Cline](https://github.com/cline/cline): Open-source AI coding agent giving developers direct access to frontier models with full transparency. ![GitHub Repo stars](https://img.shields.io/github/stars/cline/cline?style=social)
+- [MetaGPT](https://github.com/geekan/MetaGPT): 多代理框架：第一個 AI 軟體公司，邁向自然語言編程 ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
+- [OpenHands](https://github.com/All-Hands-AI/OpenHands): 🙌 OpenHands：少寫程式碼，創造更多（前身為 OpenDevin），一個由 AI 驅動的軟體開發 agents 平台 ![GitHub Repo stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=social)
+- [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot): GPT Pilot 是 Pythagora VS Code 擴充功能的核心技術，旨在提供第一個真正的 AI 開發者夥伴 ![GitHub Repo stars](https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social)
+- [Aider](https://github.com/Aider-AI/aider): aider 是您終端機中的 AI 結對編程工具 ![GitHub Repo stars](https://img.shields.io/github/stars/Aider-AI/aider?style=social)
+- [Devika](https://github.com/stitionai/devika): Devika 是一個代理式 AI 軟體工程師，能夠理解高層次的人類指令，將其分解為步驟，研究相關資訊，並撰寫程式碼以達成給定目標 ![GitHub Repo stars](https://img.shields.io/github/stars/stitionai/devika?style=social)
+- [RepoAgent](https://github.com/OpenBMB/RepoAgent): 一個由 LLM 驅動的程式庫 agent，旨在協助開發者與團隊快速生成文件並理解程式庫 ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/RepoAgent?style=social)
+- [DSPy](https://github.com/stanfordnlp/dspy): 用於編程（而非提示）基礎模型的框架 ![GitHub Repo stars](https://img.shields.io/github/stars/stanfordnlp/dspy?style=social)
+- [ThinkGPT](https://github.com/alaeddine-13/thinkgpt): Agent 技術，增強您的 LLM 並突破其極限 ![GitHub Repo stars](https://img.shields.io/github/stars/alaeddine-13/thinkgpt?style=social)
+- [PyCodeAGI](https://github.com/chakkaradeep/pyCodeAGI): 一個小型 AGI 實驗，根據使用者想建構的應用程式生成 Python 應用程式 ![GitHub Repo stars](https://img.shields.io/github/stars/chakkaradeep/pyCodeAGI?style=social)
+- [SuperAGI](https://github.com/TransformerOptimus/SuperAGI): SuperAGI - 一個開發者優先的開源自主 AI agent 框架 ![GitHub Repo stars](https://img.shields.io/github/stars/TransformerOptimus/SuperAGI?style=social)
+- [Plandex](https://github.com/plandex-ai/plandex): 用於複雜任務的 AI 編碼引擎 ![GitHub Repo stars](https://img.shields.io/github/stars/plandex-ai/plandex?style=social)
+- [Codel](https://github.com/semanser/codel): ✨ 完全自主的 AI Agent，可以使用終端機、瀏覽器與編輯器執行複雜任務與專案 ![GitHub Repo stars](https://img.shields.io/github/stars/semanser/codel?style=social)
+- [DB GPT](https://github.com/csunny/DB-GPT): 使用本地 GPT 與您的資料和環境互動，無資料外洩，100% 私密，100% 安全 ![GitHub Repo stars](https://img.shields.io/github/stars/csunny/DB-GPT?style=social)
+- [Agency](https://github.com/neurocult/agency): 🕵️‍♂️ 專為渴望透過簡潔、有效且符合 Go 語言習慣的方式探索大型語言模型（LLM）與其他生成式 AI 潛力的開發者設計的函式庫 ![GitHub Repo stars](https://img.shields.io/github/stars/neurocult/agency?style=social)
+- [TaskWeaver](https://github.com/microsoft/TaskWeaver): 一個程式碼優先的 agent 框架，用於無縫規劃與執行資料分析任務 ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/TaskWeaver?style=social)
+- [MicroAgent](https://github.com/aymenfurter/microagents): 能夠自我編輯提示詞／Python 程式碼的 Agents ![GitHub Repo stars](https://img.shields.io/github/stars/aymenfurter/microagents?style=social)
+- [SWE Agent](https://github.com/princeton-nlp/swe-agent): SWE-agent 接收 GitHub issue 並嘗試使用 GPT-4 或您選擇的 LM 自動修復它 ![GitHub Repo stars](https://img.shields.io/github/stars/princeton-nlp/swe-agent?style=social)
+- [AgentRun](https://github.com/Jonathan-Adly/AgentRun): 最簡單、最快速的方式安全執行 AI 生成的 Python 程式碼 ![GitHub Repo stars](https://img.shields.io/github/stars/Jonathan-Adly/AgentRun?style=social)
+- [Claude Engineer](https://github.com/Doriandarko/claude-engineer): Claude Engineer 是一個互動式命令列介面（CLI），利用 Anthropic Claude-3.5-Sonnet 模型的強大功能協助軟體開發任務
+- [Vision agent](https://github.com/landing-ai/vision-agent): Vision Agent 是一個函式庫，協助您利用 agent 框架生成程式碼以解決您的視覺任務 ![GitHub Repo stars](https://img.shields.io/github/stars/landing-ai/vision-agent?style=social)
+- [Nous](https://github.com/TrafficGuard/nous): TypeScript AI agent 平台，包含自主 agents、軟體開發者 agents、AI 程式碼審查 agents 等 ![GitHub Repo stars](https://img.shields.io/github/stars/TrafficGuard/nous?style=social)
+- [Cline](https://github.com/cline/cline): 開源 AI 編碼 agent，讓開發者能夠直接存取前沿模型，並具備完全透明度 ![GitHub Repo stars](https://img.shields.io/github/stars/cline/cline?style=social)
 
-## Research
+## 研究
 
-- [GPT Researcher](https://github.com/assafelovic/gpt-researcher): GPT Researcher is an autonomous agent designed for comprehensive online research on a variety of tasks. ![GitHub Repo stars](https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social)
-- [BlockAGI](https://github.com/blockpipe/blockagi): BlockAGI conducts iterative, domain-specific research, and outputs detailed narrative reports to showcase its findings ![GitHub Repo stars](https://img.shields.io/github/stars/blockpipe/blockagi?style=social)
-- [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper): data-to-paper: AI-driven research from data to human-verifiable research papers ![GitHub Repo stars](https://img.shields.io/github/stars/Technion-Kishony-lab/data-to-paper?style=social)
-- [AI Scientist](https://github.com/SakanaAI/AI-Scientist): The AI Scientist: Towards Fully Automated Open-Ended Scientific ![GitHub Repo stars](https://img.shields.io/github/stars/SakanaAI/AI-Scientist?style=social)
-- [Storm](https://github.com/stanford-oval/storm): An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. ![GitHub Repo stars](https://img.shields.io/github/stars/stanford-oval/storm?style=social)
-- [OpenLens AI](https://github.com/jarrycyx/openlens-ai): Fully Autonomous Research Agent for Health Infomatics ![GitHub Repo stars](https://img.shields.io/github/stars/jarrycyx/openlens-ai?style=social)
-- [GenoMAS](https://github.com/Liu-Hy/GenoMAS): A multi-agent framework for scientific discovery that automates gene expression analysis through code-driven workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/Liu-Hy/GenoMAS?style=social)
-- [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze): first agentic LLM for autonomous data science, supporting specific data tasks (data preparation, analysis, modeling, visualization, and insight) and data-oriented deep research (produce analyst-grade research reports). [![GitHub Repo stars](https://img.shields.io/github/stars/ruc-datalab/DeepAnalyze?style=social&label=Code+Stars)](https://github.com/ruc-datalab/DeepAnalyze)
+- [GPT Researcher](https://github.com/assafelovic/gpt-researcher): GPT Researcher 是一個自主 agent，專為針對各種任務進行全面的線上研究而設計 ![GitHub Repo stars](https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social)
+- [BlockAGI](https://github.com/blockpipe/blockagi): BlockAGI 進行迭代式、特定領域的研究，並輸出詳細的敘事報告以展示其發現 ![GitHub Repo stars](https://img.shields.io/github/stars/blockpipe/blockagi?style=social)
+- [data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper): data-to-paper：AI 驅動的研究，從資料到人類可驗證的研究論文 ![GitHub Repo stars](https://img.shields.io/github/stars/Technion-Kishony-lab/data-to-paper?style=social)
+- [AI Scientist](https://github.com/SakanaAI/AI-Scientist): AI Scientist：邁向全自動開放式科學研究 ![GitHub Repo stars](https://img.shields.io/github/stars/SakanaAI/AI-Scientist?style=social)
+- [Storm](https://github.com/stanford-oval/storm): 一個由 LLM 驅動的知識策劃系統，研究主題並生成帶有引用的完整長篇報告 ![GitHub Repo stars](https://img.shields.io/github/stars/stanford-oval/storm?style=social)
+- [OpenLens AI](https://github.com/jarrycyx/openlens-ai): 用於健康資訊學的全自主研究 Agent ![GitHub Repo stars](https://img.shields.io/github/stars/jarrycyx/openlens-ai?style=social)
+- [GenoMAS](https://github.com/Liu-Hy/GenoMAS): 一個多代理框架，用於科學發現，透過程式碼驅動的工作流程自動化基因表現分析 ![GitHub Repo stars](https://img.shields.io/github/stars/Liu-Hy/GenoMAS?style=social)
+- [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze): 首個用於自主資料科學的代理式 LLM，支援特定資料任務（資料準備、分析、建模、視覺化與洞察）以及資料導向的深度研究（產生分析師級研究報告）[![GitHub Repo stars](https://img.shields.io/github/stars/ruc-datalab/DeepAnalyze?style=social&label=Code+Stars)](https://github.com/ruc-datalab/DeepAnalyze)
 
-## Conversational / General Agents
+## 對話型／通用 Agents
 
-- [CollosalAI Chat](https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat): implement LLM with RLHF, powered by the Colossal-AI project ![GitHub Repo stars](https://img.shields.io/github/stars/hpcaitech/ColossalAI?style=social)
-- [RasaGPT](https://github.com/paulpierre/RasaGPT): RasaGPT is the first headless LLM chatbot platform built on top of Rasa and Langchain. ![GitHub Repo stars](https://img.shields.io/github/stars/paulpierre/RasaGPT?style=social)
-- [SuperAgent](https://github.com/homanp/superagent): Deploy LLM Agents to production ![GitHub Repo stars](https://img.shields.io/github/stars/homanp/superagent?style=social)
-- [BabyAGI UI](https://github.com/miurla/babyagi-ui): Make it easier to run and develop with babyagi in a web app, like a ChatGPT ![GitHub Repo stars](https://img.shields.io/github/stars/miurla/babyagi-ui?style=social)
-- [ix](https://github.com/kreneskyp/ix): Autonomous GPT-4 agent platform ![GitHub Repo stars](https://img.shields.io/github/stars/kreneskyp/ix?style=social)
-- [DuetGPT](https://github.com/kristoferlund/duet-gpt): A conversational semi-autonomous developer assistant, AI pair programming without the copypasta. ![GitHub Repo stars](https://img.shields.io/github/stars/kristoferlund/duet-gpt?style=social)
-- [Multi-Modal LangChain agents in Production](https://github.com/steamship-packages/langchain-agent-production-starter): Deploy LangChain Agents and connect them to Telegram ![GitHub Repo stars](https://img.shields.io/github/stars/steamship-packages/langchain-agent-production-starter?style=social)
-- [Autonomous HR Chatbot](https://github.com/stepanogil/autonomous-hr-chatbot): An autonomous agent that can answer HR related queries autonomously using the tools it has on hand ![GitHub Repo stars](https://img.shields.io/github/stars/stepanogil/autonomous-hr-chatbot?style=social)
-- [LLama Cpp Agent](https://github.com/Maximilian-Winter/llama-cpp-agent): The llama-cpp-agent framework is a tool designed for easy interaction with Large Language Models ![GitHub Repo stars](https://img.shields.io/github/stars/Maximilian-Winter/llama-cpp-agent?style=social)
-- [Memgpt](https://github.com/cpacker/memgpt): Create LLM agents with long-term memory and custom tools 📚🦙 ![Github Repo stars](https://img.shields.io/github/stars/cpacker/memgpt?style=social)
-- [GPT Agent](https://github.com/iris-networks/gpt-agent): The Free, Open-Source AI Agent for Computer Automation ![GitHub Repo stars](https://img.shields.io/github/stars/iris-networks/gpt-agent?style=social)
-- [joinly](https://github.com/joinly-ai/joinly): Voice-first AI Assistant for online meetings that can actively participate and solve tasks live during the meeting ![GitHub Repo stars](https://img.shields.io/github/stars/joinly-ai/joinly?style=social)
-- [Gobii](https://github.com/gobii-ai/gobii-platform): Gobii is an open-source platform for deploying and managing browser-use agents at scale with a conversational interface and API ![GitHub Repo stars](https://img.shields.io/github/stars/gobii-ai/gobii-platform?style=social)
+- [CollosalAI Chat](https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat): 使用 RLHF 實作 LLM，由 Colossal-AI 專案提供支援 ![GitHub Repo stars](https://img.shields.io/github/stars/hpcaitech/ColossalAI?style=social)
+- [RasaGPT](https://github.com/paulpierre/RasaGPT): RasaGPT 是第一個建立在 Rasa 與 Langchain 之上的無頭 LLM 聊天機器人平台 ![GitHub Repo stars](https://img.shields.io/github/stars/paulpierre/RasaGPT?style=social)
+- [SuperAgent](https://github.com/homanp/superagent): 將 LLM Agents 部署到生產環境 ![GitHub Repo stars](https://img.shields.io/github/stars/homanp/superagent?style=social)
+- [BabyAGI UI](https://github.com/miurla/babyagi-ui): 讓在網頁應用程式中執行與開發 babyagi 變得更容易，就像 ChatGPT 一樣 ![GitHub Repo stars](https://img.shields.io/github/stars/miurla/babyagi-ui?style=social)
+- [ix](https://github.com/kreneskyp/ix): 自主 GPT-4 agent 平台 ![GitHub Repo stars](https://img.shields.io/github/stars/kreneskyp/ix?style=social)
+- [DuetGPT](https://github.com/kristoferlund/duet-gpt): 一個對話式半自主開發者助理，AI 結對編程而不需要複製貼上 ![GitHub Repo stars](https://img.shields.io/github/stars/kristoferlund/duet-gpt?style=social)
+- [Multi-Modal LangChain agents in Production](https://github.com/steamship-packages/langchain-agent-production-starter): 部署 LangChain Agents 並將其連接到 Telegram ![GitHub Repo stars](https://img.shields.io/github/stars/steamship-packages/langchain-agent-production-starter?style=social)
+- [Autonomous HR Chatbot](https://github.com/stepanogil/autonomous-hr-chatbot): 一個自主 agent，能夠使用手邊的工具自主回答 HR 相關查詢 ![GitHub Repo stars](https://img.shields.io/github/stars/stepanogil/autonomous-hr-chatbot?style=social)
+- [LLama Cpp Agent](https://github.com/Maximilian-Winter/llama-cpp-agent): llama-cpp-agent 框架是一個專為與大型語言模型輕鬆互動而設計的工具 ![GitHub Repo stars](https://img.shields.io/github/stars/Maximilian-Winter/llama-cpp-agent?style=social)
+- [Memgpt](https://github.com/cpacker/memgpt): 建立具有長期記憶與自訂工具的 LLM agents 📚🦙 ![Github Repo stars](https://img.shields.io/github/stars/cpacker/memgpt?style=social)
+- [GPT Agent](https://github.com/iris-networks/gpt-agent): 用於電腦自動化的免費開源 AI Agent ![GitHub Repo stars](https://img.shields.io/github/stars/iris-networks/gpt-agent?style=social)
+- [joinly](https://github.com/joinly-ai/joinly): 語音優先的 AI 助理，用於線上會議，能在會議期間積極參與並即時解決任務 ![GitHub Repo stars](https://img.shields.io/github/stars/joinly-ai/joinly?style=social)
+- [Gobii](https://github.com/gobii-ai/gobii-platform): Gobii 是一個開源平台，用於大規模部署與管理 browser-use agents，具備對話介面與 API ![GitHub Repo stars](https://img.shields.io/github/stars/gobii-ai/gobii-platform?style=social)
 
-## Game / Simulation
+## 遊戲／模擬
 
-- [Camel-AutoGPT](https://github.com/SamurAIGPT/Camel-AutoGPT): role-playing approach for LLMs and auto-agents like BabyAGI & AutoGPT ![GitHub Repo stars](https://img.shields.io/github/stars/SamurAIGPT/Camel-AutoGPT?style=social)
-- [SkyAGI](https://github.com/litanlitudan/skyagi): Emerging human-behavior simulation capability in LLM agents ![GitHub Repo stars](https://img.shields.io/github/stars/litanlitudan/skyagi?style=social)
-- [Voyager](https://github.com/MineDojo/Voyager): An Open-Ended Embodied Agent with Large Language Models ![GitHub Repo stars](https://img.shields.io/github/stars/MineDojo/Voyager?style=social)
+- [Camel-AutoGPT](https://github.com/SamurAIGPT/Camel-AutoGPT): 為 LLM 與自動 agents（如 BabyAGI 與 AutoGPT）提供的角色扮演方法 ![GitHub Repo stars](https://img.shields.io/github/stars/SamurAIGPT/Camel-AutoGPT?style=social)
+- [SkyAGI](https://github.com/litanlitudan/skyagi): LLM agents 中新興的人類行為模擬能力 ![GitHub Repo stars](https://img.shields.io/github/stars/litanlitudan/skyagi?style=social)
+- [Voyager](https://github.com/MineDojo/Voyager): 一個具備大型語言模型的開放式具身 Agent ![GitHub Repo stars](https://img.shields.io/github/stars/MineDojo/Voyager?style=social)
 
-## Knowledge Management
+## 知識管理
 
-- [Private GPT](https://github.com/imartinez/privateGPT): Interact privately with your documents using the power of GPT, 100% privately, no data leaks ![GitHub Repo stars](https://img.shields.io/github/stars/imartinez/privateGPT?style=social)
-- [Local GPT](https://github.com/PromtEngineer/localGPT): Inspired on Private GPT with the GPT4ALL model replaced with the Vicuna-7B model and using the InstructorEmbeddings instead of LlamaEmbeddings ![GitHub Repo stars](https://img.shields.io/github/stars/PromtEngineer/localGPT?style=social)
-- [LLocalSearch](https://github.com/nilsherzig/LLocalSearch): LLocalSearch is a completely locally running search aggregator using LLM Agents. The user can ask a question and the system will use a chain of LLMs to find the answer. The user can see the progress of the agents and the final answer. No OpenAI or Google API keys are needed. ![GitHub Repo stars](https://img.shields.io/github/stars/nilsherzig/LLocalSearch?style=social)
-- [Second Brain AI Agent](https://github.com/flepied/second-brain-agent): A streamlit app to dialog with your second brain notes using OpenAI and ChromaDB locally. ![GitHub Repo stars](https://img.shields.io/github/stars/flepied/second-brain-agent?style=social)
+- [Private GPT](https://github.com/imartinez/privateGPT): 使用 GPT 的強大功能私密地與您的文件互動，100% 私密，無資料外洩 ![GitHub Repo stars](https://img.shields.io/github/stars/imartinez/privateGPT?style=social)
+- [Local GPT](https://github.com/PromtEngineer/localGPT): 受 Private GPT 啟發，將 GPT4ALL 模型替換為 Vicuna-7B 模型，並使用 InstructorEmbeddings 而非 LlamaEmbeddings ![GitHub Repo stars](https://img.shields.io/github/stars/PromtEngineer/localGPT?style=social)
+- [LLocalSearch](https://github.com/nilsherzig/LLocalSearch): LLocalSearch 是一個完全在本地執行的搜尋聚合器，使用 LLM Agents。使用者可以提出問題，系統將使用 LLM 鏈來尋找答案。使用者可以看到 agents 的進度與最終答案。不需要 OpenAI 或 Google API 金鑰 ![GitHub Repo stars](https://img.shields.io/github/stars/nilsherzig/LLocalSearch?style=social)
+- [Second Brain AI Agent](https://github.com/flepied/second-brain-agent): 一個 streamlit 應用程式，使用 OpenAI 與 ChromaDB 在本地與您的第二大腦筆記對話 ![GitHub Repo stars](https://img.shields.io/github/stars/flepied/second-brain-agent?style=social)
 
-## Automation
+## 自動化
 
-- [DemoGPT](https://github.com/melih-unsal/DemoGPT): DemoGPT enables you to create quick demos by just using prompt. It applies ToT approach on Langchain documentation tree. ![GitHub Repo stars](https://img.shields.io/github/stars/melih-unsal/DemoGPT?style=social)
-- [RestGPT](https://github.com/Yifan-Song793/RestGPT): An LLM-based autonomous agent controlling real-world applications via RESTful APIs ![GitHub Repo stars](https://img.shields.io/github/stars/Yifan-Song793/RestGPT?style=social)
-- [XAgent](https://github.com/OpenBMB/XAgent): An Autonomous LLM Agent for Complex Task Solving ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/XAgent?style=social)
-- [LLM Agents](https://github.com/mpaepper/llm_agents): Build agents which are controlled by LLMs ![GitHub Repo stars](https://img.shields.io/github/stars/mpaepper/llm_agents?style=social)
-- [uAgents](https://github.com/fetchai/uAgents): A fast and lightweight framework for creating decentralized agents with ease. ![GitHub Repo stars](https://img.shields.io/github/stars/fetchai/uAgents?style=social)
-- [Maestro](https://github.com/Doriandarko/maestro): A framework for Claude Opus to intelligently orchestrate subagents. ![GitHub Repo stars](https://img.shields.io/github/stars/Doriandarko/maestro?style=social)
-- [llama-agents](https://github.com/run-llama/llama-agents): llama-agents is an async-first framework for building, iterating, and productionizing multi-agent systems, including multi-agent communication, distributed tool execution, human-in-the-loop, and more ![GitHub Repo stars](https://img.shields.io/github/stars/run-llama/llama-agents?style=social)
-- [Phidata](https://github.com/phidatahq/phidata): Build AI Assistants with memory, knowledge and tools. ![GitHub Repo stars](https://img.shields.io/github/stars/phidatahq/phidata?style=social)
-- [AgentK](https://github.com/mikekelly/AgentK): An autoagentic AGI that is self-evolving and modular. ![GitHub Repo stars](https://img.shields.io/github/stars/mikekelly/AgentK?style=social)
-- [ADAS](https://github.com/ShengranHu/ADAS): Automated Design of Agentic Systems ![GitHub Repo stars](https://img.shields.io/github/stars/ShengranHu/ADAS?style=social)
-- [Giselle](https://github.com/giselles-ai/giselle): Giselle is an agentic workflow builder that empowers you to create AI-driven solutions with ease. ![Github Repo stars](https://img.shields.io/github/stars/giselles-ai/giselle?style=social)
+- [DemoGPT](https://github.com/melih-unsal/DemoGPT): DemoGPT 讓您只需使用提示詞就能建立快速示範。它在 Langchain 文件樹上應用 ToT 方法 ![GitHub Repo stars](https://img.shields.io/github/stars/melih-unsal/DemoGPT?style=social)
+- [RestGPT](https://github.com/Yifan-Song793/RestGPT): 一個基於 LLM 的自主 agent，透過 RESTful API 控制真實世界的應用程式 ![GitHub Repo stars](https://img.shields.io/github/stars/Yifan-Song793/RestGPT?style=social)
+- [XAgent](https://github.com/OpenBMB/XAgent): 用於解決複雜任務的自主 LLM Agent ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/XAgent?style=social)
+- [LLM Agents](https://github.com/mpaepper/llm_agents): 打造由 LLM 控制的 agents ![GitHub Repo stars](https://img.shields.io/github/stars/mpaepper/llm_agents?style=social)
+- [uAgents](https://github.com/fetchai/uAgents): 一個快速且輕量級的框架，用於輕鬆建立去中心化 agents ![GitHub Repo stars](https://img.shields.io/github/stars/fetchai/uAgents?style=social)
+- [Maestro](https://github.com/Doriandarko/maestro): 一個讓 Claude Opus 智慧地編排子代理的框架 ![GitHub Repo stars](https://img.shields.io/github/stars/Doriandarko/maestro?style=social)
+- [llama-agents](https://github.com/run-llama/llama-agents): llama-agents 是一個非同步優先框架，用於建構、迭代與將多代理系統產品化，包括多代理通訊、分散式工具執行、人在迴路等 ![GitHub Repo stars](https://img.shields.io/github/stars/run-llama/llama-agents?style=social)
+- [Phidata](https://github.com/phidatahq/phidata): 建構具備記憶、知識與工具的 AI 助理 ![GitHub Repo stars](https://img.shields.io/github/stars/phidatahq/phidata?style=social)
+- [AgentK](https://github.com/mikekelly/AgentK): 一個自我進化且模組化的自動代理式 AGI ![GitHub Repo stars](https://img.shields.io/github/stars/mikekelly/AgentK?style=social)
+- [ADAS](https://github.com/ShengranHu/ADAS): 代理式系統的自動化設計 ![GitHub Repo stars](https://img.shields.io/github/stars/ShengranHu/ADAS?style=social)
+- [Giselle](https://github.com/giselles-ai/giselle): Giselle 是一個代理式工作流程建構器，讓您能夠輕鬆建立 AI 驅動的解決方案 ![Github Repo stars](https://img.shields.io/github/stars/giselles-ai/giselle?style=social)
 
-### Browser
+### 瀏覽器
 
-- [AgentGPT](https://github.com/reworkd/AgentGPT): AI Agents with Langchain & OpenAI (Vercel / Nextjs) ![GitHub Repo stars](https://img.shields.io/github/stars/reworkd/AgentGPT?style=social)
-- [OpenAgents](https://github.com/xlang-ai/OpenAgents): An Open Platform for Language Agents in the Wild ![GitHub Repo stars](https://img.shields.io/github/stars/xlang-ai/OpenAgents?style=social)
-- [WebQA-Agent](https://github.com/MigoXLab/webqa-agent/tree/main): Autonomous web agent that audits performance, functionality & UX for any web product ![GitHub Repo stars](https://img.shields.io/github/stars/MigoXLab/webqa-agent?style=social)
+- [AgentGPT](https://github.com/reworkd/AgentGPT): 使用 Langchain 與 OpenAI 的 AI Agents（Vercel / Nextjs）![GitHub Repo stars](https://img.shields.io/github/stars/reworkd/AgentGPT?style=social)
+- [OpenAgents](https://github.com/xlang-ai/OpenAgents): 適用於野外語言 agents 的開放平台 ![GitHub Repo stars](https://img.shields.io/github/stars/xlang-ai/OpenAgents?style=social)
+- [WebQA-Agent](https://github.com/MigoXLab/webqa-agent/tree/main): 自主網頁 agent，為任何網頁產品稽核效能、功能與使用者體驗 ![GitHub Repo stars](https://img.shields.io/github/stars/MigoXLab/webqa-agent?style=social)
 
-### Multimodal
+### 多模態
 
-- [Pipecat](https://github.com/pipecat-ai/pipecat): Open Source framework for voice and multimodal conversational AI. ![GitHub Repo stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social)
+- [Pipecat](https://github.com/pipecat-ai/pipecat): 用於語音與多模態對話式 AI 的開源框架 ![GitHub Repo stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social)
